@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VitalMax - Energia e Vitalidade Premium</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        wine: '#722F37',
+        gold: '#D4AF37',
+        warmRed: '#B91C1C',
+        softBlack: '#1F2937',
+        greenCheck: '#22c55e'
+      }
+    }
+  }
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+.gradient-bg { background: linear-gradient(135deg, #722F37 0%, #B91C1C 100%); }
+.gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F59E0B 100%); }
+.pulse-glow { animation: pulse-glow 2s infinite; }
+@keyframes pulse-glow {0%,100%{box-shadow:0 0 20px rgba(212,175,55,0.3);}50%{box-shadow:0 0 30px rgba(212,175,55,0.6);}}
+.countdown { font-family: 'Courier New', monospace; font-weight: bold;}
+.carousel {overflow: hidden; position: relative;}
+.carousel-inner {display: flex; transition: transform 0.5s ease;}
+</style>
+</head>
+<body class="bg-gray-50">
+
+<!-- Header -->
+<header class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="flex items-center space-x-2">
+      <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center">
+        <span class="text-white font-bold text-xl">V</span>
+      </div>
+      <span class="text-2xl font-bold text-softBlack">VitalMax</span>
+    </div>
+    <div class="hidden sm:flex items-center space-x-6 text-gray-600 text-sm">
+      <span>🔒 Compra 100% Segura</span>
+      <span>📦 Entrega Discreta</span>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="gradient-bg text-white py-16">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <div class="bg-gold text-softBlack px-4 py-2 rounded-full inline-block mb-6 font-semibold">
+      ⚡ OFERTA ESPECIAL - ÚLTIMAS 24 HORAS
+    </div>
+    <h1 class="text-5xl md:text-6xl font-bold mb-6">Recupere sua Energia e Vitalidade</h1>
+    <p class="text-xl mb-8 max-w-3xl mx-auto">Suplementos premium para homens e mulheres de 35 a 70 anos. Fórmulas naturais que transformam sua disposição diária.</p>
+    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 sm:p-8 mb-8 max-w-2xl mx-auto">
+      <div class="text-3xl font-bold mb-4">COMBO ESPECIAL</div>
+      <div class="flex justify-center items-baseline space-x-4 mb-4">
+        <span class="text-2xl line-through opacity-70">R$ 73,88</span>
+        <span class="text-5xl font-bold text-gold">R$ 59,90</span>
+      </div>
+      <div class="text-lg mb-6">Economia de R$ 13,98 + BÔNUS GRÁTIS</div>
+      <div class="countdown text-2xl font-bold mb-6">⏰ <span id="countdown">23:45:12</span></div>
+      <a href="#" id="checkout-link-combo-hero" class="gold-gradient text-softBlack px-10 py-4 rounded-full text-xl font-bold hover:scale-105 transform transition-all pulse-glow inline-block">
+        GARANTIR MEU COMBO AGORA
+      </a>
+      <div class="mt-4 text-sm opacity-90">⚠️ Restam apenas 7 unidades</div>
+    </div>
+  </div>
+</section>
+
+<!-- Produtos -->
+<section id="products" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center text-softBlack mb-12">Nossos Produtos Premium</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Masculino -->
+      <div class="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-xl border flex flex-col">
+        <div class="text-center mb-6">
+          <div class="w-20 h-20 gradient-bg rounded-full mx-auto mb-4 flex items-center justify-center">
+            <span class="text-white text-3xl">💪</span>
+          </div>
+          <h3 class="text-2xl font-bold text-softBlack mb-2">VitalMax Masculino</h3>
+          <p class="text-gray-600">Energia e vitalidade para homens</p>
+        </div>
+        <ul class="space-y-3 mb-6 flex-grow">
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Aumenta energia e disposição</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Melhora foco e concentração</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Fortalece vitalidade natural</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Ingredientes naturais</span></li>
+        </ul>
+        <div class="text-center mt-auto">
+          <div class="text-3xl font-bold text-wine mb-4">R$ 37,99</div>
+          <a href="#" id="checkout-link-masculino" class="bg-wine text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all inline-block">
+            COMPRAR AGORA
+          </a>
+        </div>
+      </div>
+      <!-- Feminino -->
+      <div class="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-xl border flex flex-col">
+        <div class="text-center mb-6">
+          <div class="w-20 h-20 gradient-bg rounded-full mx-auto mb-4 flex items-center justify-center">
+            <span class="text-white text-3xl">🌸</span>
+          </div>
+          <h3 class="text-2xl font-bold text-softBlack mb-2">VitalMax Feminino</h3>
+          <p class="text-gray-600">Energia e bem-estar para mulheres</p>
+        </div>
+        <ul class="space-y-3 mb-6 flex-grow">
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Equilibra energia hormonal</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Reduz fadiga e cansaço</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Melhora disposição diária</span></li>
+          <li class="flex items-center space-x-3"><span class="text-greenCheck">✓</span><span>Fórmula especial feminina</span></li>
+        </ul>
+        <div class="text-center mt-auto">
+          <div class="text-3xl font-bold text-wine mb-4">R$ 35,89</div>
+          <a href="#" id="checkout-link-feminino" class="bg-wine text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all inline-block">
+            COMPRAR AGORA
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Combo -->
+<section class="py-16 bg-gradient-to-br from-wine to-warmRed text-white text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-4xl font-bold mb-8">🔥 COMBO IRRESISTÍVEL</h2>
+    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+      <div class="grid md:grid-cols-3 gap-6 items-center">
+        <div><div class="text-xl font-semibold mb-2">VitalMax Masculino</div><div class="text-2xl font-bold">R$ 37,99</div></div>
+        <div class="text-4xl">+</div>
+        <div><div class="text-xl font-semibold mb-2">VitalMax Feminino</div><div class="text-2xl font-bold">R$ 35,89</div></div>
+      </div>
+      <div class="border-t border-white/20 my-6 pt-6">
+        <div class="text-lg mb-2">Valor individual: <span class="line-through">R$ 73,88</span></div>
+        <div class="text-4xl font-bold text-gold mb-4">COMBO: R$ 59,90</div>
+        <div class="text-xl font-semibold text-gold">ECONOMIA DE R$ 13,98</div>
+      </div>
+      <a href="#" id="checkout-link-combo-section" class="gold-gradient text-softBlack px-12 py-4 rounded-full text-xl font-bold hover:scale-105 transform transition-all pulse-glow inline-block">
+        QUERO O COMBO AGORA
+      </a>
+    </div>
+    <div class="text-lg">⚠️ Oferta válida apenas hoje • Últimas unidades disponíveis</div>
+  </div>
+</section>
+
+<!-- Depoimentos em carrossel -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-4xl font-bold text-softBlack mb-12">O Que Nossos Clientes Dizem</h2>
+    <div class="carousel relative">
+      <div class="carousel-inner" id="testimonial-inner">
+        <div class="bg-white rounded-2xl p-6 shadow-lg mx-2 flex-shrink-0 min-w-full">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-wine rounded-full flex items-center justify-center text-white font-bold">M</div>
+            <div class="ml-3 text-left"><div class="font-semibold">Maria S., 52 anos</div><div class="text-yellow-500">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p class="text-gray-700">"Depois dos 50, sentia muito cansaço. Com o VitalMax Feminino, recuperei minha energia. Recomendo!"</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-lg mx-2 flex-shrink-0 min-w-full">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-wine rounded-full flex items-center justify-center text-white font-bold">J</div>
+            <div class="ml-3 text-left"><div class="font-semibold">João P., 45 anos</div><div class="text-yellow-500">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p class="text-gray-700">"Trabalho muito e estava sempre exausto. O VitalMax Masculino mudou minha rotina. Tenho muito mais disposição agora."</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-lg mx-2 flex-shrink-0 min-w-full">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-wine rounded-full flex items-center justify-center text-white font-bold">C</div>
+            <div class="ml-3 text-left"><div class="font-semibold">Carlos & Ana, 58 anos</div><div class="text-yellow-500">⭐⭐⭐⭐⭐</div></div>
+          </div>
+          <p class="text-gray-700">"Compramos o combo e foi a melhor decisão. Ambos sentimos mais energia e vitalidade!"</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-2xl font-bold text-softBlack mt-8">Mais de 15.000 clientes satisfeitos</div>
+    <div class="text-yellow-500 text-3xl">⭐⭐⭐⭐⭐ 4.9/5.0</div>
+  </div>
+</section>
+
+<!-- Bônus e Garantia -->
+<section class="py-16 bg-gold text-softBlack text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-4xl font-bold mb-8">🎁 BÔNUS EXCLUSIVO</h2>
+    <div class="bg-white rounded-2xl p-8 shadow-2xl mb-8">
+      <div class="flex items-center justify-center mb-6">
+        <div class="w-20 h-20 bg-wine rounded-full flex items-center justify-center text-white text-4xl">📖</div>
+      </div>
+      <h3 class="text-3xl font-bold mb-4">Guia +Energia</h3>
+      <p class="text-xl mb-6">E-book digital com 50 páginas de dicas exclusivas para maximizar sua energia e vitalidade natural. Inclui receitas, exercícios e hábitos saudáveis.</p>
+      <div class="bg-wine text-white rounded-xl p-4 mb-6">
+        <div class="text-2xl font-bold">VALOR: R$ 29,90</div>
+        <div class="text-xl">GRÁTIS com qualquer compra!</div>
+      </div>
+      <div class="text-lg font-semibold">✅ Enviado automaticamente por email após a compra</div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-softBlack text-white py-12 text-center">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex items-center justify-center space-x-2 mb-6">
+      <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center"><span class="text-white font-bold text-xl">V</span></div>
+      <span class="text-2xl font-bold">VitalMax</span>
+    </div>
+    <p class="text-gray-400 mb-6">Sua energia e vitalidade são nossa prioridade. Produtos premium para uma vida mais plena.</p>
+    <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 text-sm text-gray-400">
+      <span>📞 (11) 9999-9999</span>
+      <span>📧 contato@vitalmax.com.br</span>
+      <span>🕒 Atendimento: 8h às 18h</span>
+    </div>
+    <div class="mt-8 pt-8 border-t border-gray-700 text-sm text-gray-400">
+      © 2024 VitalMax. Todos os direitos reservados. | CNPJ: 00.000.000/0001-00
+    </div>
+  </div>
+</footer>
+
+<script>
+// Checkout Links
+const checkoutLinks = {
+  combo: 'SEU_LINK_COMBO',
+  masculino: 'SEU_LINK_MASCULINO',
+  feminino: 'SEU_LINK_FEMININO'
+};
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('checkout-link-combo-hero').href = checkoutLinks.combo;
+  document.getElementById('checkout-link-combo-section').href = checkoutLinks.combo;
+  document.getElementById('checkout-link-masculino').href = checkoutLinks.masculino;
+  document.getElementById('checkout-link-feminino').href = checkoutLinks.feminino;
+});
+
+// Countdown
+function updateCountdown() {
+  const now = new Date().getTime();
+  const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate()+1); tomorrow.setHours(0,0,0,0);
+  const distance = tomorrow - now;
+  const hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+  const minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+  const seconds = Math.floor((distance % (1000*60)) / 1000);
+  const countdownEl = document.getElementById('countdown');
+  if(countdownEl) countdownEl.textContent = `${hours.toString().padStart(2,'0')}:${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+}
+setInterval(updateCountdown,1000); updateCountdown();
+
+// Carrossel de Depoimentos
+let carouselIndex = 0;
+const inner = document.getElementById('testimonial-inner');
+function showNextTestimonial() {
+  carouselIndex = (carouselIndex + 1) % inner.children.length;
+  inner.style.transform = `translateX(-${carouselIndex * 100}%)`;
+}
+setInterval(showNextTestimonial, 4000);
+</script>
+</body>
+</html>
